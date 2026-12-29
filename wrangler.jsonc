@@ -1,9 +1,0 @@
-{
-  "name": "drishti-ai",
-  "main": "worker.js",
-  "compatibility_date": "2026-08-04",
-  "build": { "command": "node scripts/build-site.mjs" },
-  "assets": { "directory": ".site" },
-  // The code only connects Telegram on the real site; this is how it recognises it
-  "vars": { "VERCEL_ENV": "production" }
-}

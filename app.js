@@ -11,8 +11,8 @@ import { cleanRows, cleanOrders, cleanCompetitors, EVENTS } from './lib/analyze.
 import { RULE_TYPES, DEFAULT_RULES, cleanRule, ruleText } from './lib/rules.js';
 import { SCENARIOS, scenariosFor, applyScenario, scenarioContext, useCustom, cleanDraft, draftLocally } from './lib/scenarios.js';
 
-// When the page is opened from GitHub Pages, talk to the Cloudflare server.
-const API = location.hostname.endsWith('github.io') ? 'https://drishti-ai.mayankmalviya64.workers.dev' : '';
+// When the page is opened from GitHub Pages, talk to the Vercel backend.
+const API = location.hostname.endsWith('github.io') ? 'https://drishti-ai-mvp.vercel.app' : '';
 
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
