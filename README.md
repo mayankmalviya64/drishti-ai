@@ -2,7 +2,7 @@
 
 **See every ad leak before it costs you.** Five AI agents that watch a D2C brand's ads on Facebook, Instagram, Google and OTT/TV, fix what is leaking money within guardrails, ask before big moves, and grade themselves on true (Shopify) revenue.
 
-- Live app: https://drishti-ai-mvp.vercel.app (also served at https://mayankmalviya64.github.io/drishti-ai/, which calls the same backend)
+- Live app: https://drishti-ai.mayankmalviya64.workers.dev (also served at https://mayankmalviya64.github.io/drishti-ai/, which calls the same backend)
 - How it works (story + playground): `story.html`
 
 ## Try it in 30 seconds
@@ -25,7 +25,7 @@ Add a twist (pixel break or market shock) to see the diagnosis change: tracking 
 | Sample data | `lib/sample.js` | Glowveda (Shreya), Crunchkart (Aarush) and Shyamlal Masale (Mr. Shyamlal) 14-day exports |
 | API | `api/run.js` (stream), `api/connect.js` (Sheets, Meta), `api/notify.js` (Slack/Discord), `api/ask.js`, `api/health.js` | Vercel functions |
 
-## Environment variables (Vercel)
+## Environment variables (Cloudflare: `npx wrangler secret put NAME`; put the site live with `npx wrangler deploy`)
 - `GROQ_API_KEY`: free key from https://console.groq.com/keys (turns on AI reasoning)
 - `GEMINI_API_KEY` (optional fallback): https://aistudio.google.com/apikey
 - `SLACK_WEBHOOK_URL` (optional default approvals channel)
